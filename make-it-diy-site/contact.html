@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Make It</title>
+<meta name="description" content="Send feedback, a project idea, or a question to Make It.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="ruler-nav">
+  <div class="wrap">
+    <a href="index.html" class="brand">Make It <span>DIY WORKSHOP</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">Get in touch</p>
+      <h1 style="font-size:clamp(2rem,4vw,2.6rem); max-width:20ch;">Questions, feedback, or a project you want to see</h1>
+      <p style="color:#cfe0ee; max-width:60ch; margin-bottom:40px;">Send a message using the form below. Whether a project didn't turn out right, an instruction was unclear, or you have an idea worth adding to the list — all of it is useful.</p>
+
+      <div class="contact-grid">
+        <div class="info-card">
+          <h3>Other ways to reach out</h3>
+          <ul>
+            <li><b>Email</b>hello@lykheng-diy.example</li>
+            <li><b>Response time</b>Usually within 2–3 days</li>
+            <li><b>Best for</b>Project feedback, corrections, and new project suggestions</li>
+          </ul>
+        </div>
+
+        <form class="order-form" id="contactForm" novalidate>
+          <span class="form-tag">Message form</span>
+
+          <div class="field" id="nameField">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+            <p class="err-msg">Please enter your name.</p>
+          </div>
+
+          <div class="field" id="emailField">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+            <p class="err-msg">Please enter a valid email address.</p>
+          </div>
+
+          <div class="field" id="messageField">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <p class="err-msg">Please enter a message.</p>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send message</button>
+
+          <div class="form-status" id="formStatus" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 Make It DIY Workshop. Built with HTML &amp; CSS.</p>
+    <ul class="foot-links">
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
